@@ -1,0 +1,30 @@
+{
+  "redirects": [
+    { "source": "/dashboard.html", "destination": "/dashboardadm", "permanent": true },
+    { "source": "/login.html", "destination": "/login", "permanent": true },
+    { "source": "/contacter.html", "destination": "/contact", "permanent": true },
+    { "source": "/maps.html", "destination": "/maps", "permanent": true },
+    { "source": "/mods.html", "destination": "/jobs", "permanent": true },
+    { "source": "/script.html", "destination": "/script", "permanent": true },
+    { "source": "/Aide.html", "destination": "/Aide", "permanent": true },
+    { "source": "/about.html", "destination": "/about", "permanent": true },
+    { "source": "/R-staff.html", "destination": "/R-staff", "permanent": true },
+    { "source": "/design.html", "destination": "/design", "permanent": true },
+    { "source": "/Rejoindre.html", "destination": "/rejoindre-nous", "permanent": true },
+    { "source": "/index.html", "destination": "/home", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/dashboardadm", "destination": "/dashboard.html" },
+    { "source": "/login", "destination": "/login.html" },
+    { "source": "/contact", "destination": "/contacter.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/maps", "destination": "/maps.html" },
+    { "source": "/script", "destination": "/script.html" },
+    { "source": "/Aide", "destination": "/Aide.html" },
+    { "source": "/R-staff", "destination": "/R-staff.html" },
+    { "source": "/jobs", "destination": "/mods.html" },
+    { "source": "/design", "destination": "/design.html" },
+    { "source": "/rejoindre-nous", "destination": "/Rejoindre.html" },
+    { "source": "/home", "destination": "/index.html" }
+  ]
+}
